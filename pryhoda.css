@@ -2,3 +2,13 @@
   font-family: monospace; 
   min-width: 100ex; min-height: 50em
 }
+
+.topbar ul li { display: inline-block; padding-left: 1em }
+
+.topbar ul li a:link { color: white }
+.topbar ul li a:visited { color: lightgray }
+
+.topbar ul {
+  list-style-type: none; background-color: black;
+  padding-left: 0; padding-top: 1ex; padding-bottom: 1ex
+}
